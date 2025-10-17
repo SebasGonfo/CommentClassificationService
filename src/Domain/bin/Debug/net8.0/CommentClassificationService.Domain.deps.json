@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CommentClassificationService.Domain/1.0.0": {
+        "runtime": {
+          "CommentClassificationService.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CommentClassificationService.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

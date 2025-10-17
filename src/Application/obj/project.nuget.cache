@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "GCMSfY7UirA=",
+  "success": true,
+  "projectFilePath": "/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/CommentClassificationService.Application.csproj",
+  "expectedPackageFiles": [
+    "/Users/josebas/.nuget/packages/mediatr/12.4.1/mediatr.12.4.1.nupkg.sha512",
+    "/Users/josebas/.nuget/packages/mediatr.contracts/2.0.1/mediatr.contracts.2.0.1.nupkg.sha512",
+    "/Users/josebas/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.2/microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512",
+    "/Users/josebas/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.2/microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

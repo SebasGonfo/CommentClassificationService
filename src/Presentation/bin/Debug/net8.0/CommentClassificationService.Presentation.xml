@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>CommentClassificationService.Presentation</name>
+    </assembly>
+    <members>
+        <member name="M:CommentClassificationService.Presentation.controllers.ClassificationController.ClassifyComment(CommentClassificationService.Application.dtos.ClassifyCommentRequestDto,System.Threading.CancellationToken)">
+            <summary>
+            Classifies a customer comment using LLM
+            </summary>
+            <param name="request">The comment text to classify</param>
+            <returns>Classification result with labels and sentiment</returns>
+            [Authorize] 
+        </member>
+        <member name="M:CommentClassificationService.Presentation.controllers.ClassificationController.Health">
+            <summary>
+            Health check endpoint
+            </summary>
+        </member>
+    </members>
+</doc>

@@ -1,0 +1,15 @@
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/bin/Debug/net8.0/CommentClassificationService.Application.deps.json
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/bin/Debug/net8.0/CommentClassificationService.Application.dll
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/bin/Debug/net8.0/CommentClassificationService.Application.pdb
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/bin/Debug/net8.0/CommentClassificationService.Domain.dll
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/bin/Debug/net8.0/CommentClassificationService.Domain.pdb
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/obj/Debug/net8.0/CommentClassificationService.Application.csproj.AssemblyReference.cache
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/obj/Debug/net8.0/CommentClassificationService.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/obj/Debug/net8.0/CommentClassificationService.Application.AssemblyInfoInputs.cache
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/obj/Debug/net8.0/CommentClassificationService.Application.AssemblyInfo.cs
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/obj/Debug/net8.0/CommentClassificationService.Application.csproj.CoreCompileInputs.cache
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/obj/Debug/net8.0/CommentC.1D87F333.Up2Date
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/obj/Debug/net8.0/CommentClassificationService.Application.dll
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/obj/Debug/net8.0/refint/CommentClassificationService.Application.dll
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/obj/Debug/net8.0/CommentClassificationService.Application.pdb
+/Users/josebas/Documents/Proyectos/NET_CORE/CommentClassificationService/src/Application/obj/Debug/net8.0/ref/CommentClassificationService.Application.dll

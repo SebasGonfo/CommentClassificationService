@@ -1,0 +1,70 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: comment_classification_db
+    environment:
+      POSTGRES_DB: CommentClassificationDb
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: SecurePassword123!
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - comment_net
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama_service
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - comment_net
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: comment_classification_api
+    environment:
+      ConnectionStrings__DefaultConnection: "Host=postgres;Port=5432;Database=CommentClassificationDb;Username=admin;Password=SecurePassword123!"
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+      Ollama__BaseUrl: "http://ollama:11434"
+      Ollama__Model: "llama3.2:3b"
+    ports:
+      - "8080:8080"
+      - "5005:5005"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      ollama:
+        condition: service_started
+    networks:
+      - comment_net
+    command: >
+      sh -c "
+        echo 'Waiting for database to be ready...' &&
+        sleep 5 &&
+        dotnet CommentClassificationService.Presentation.dll
+      "
+
+volumes:
+  postgres_data:
+  ollama_data:
+
+networks:
+  comment_net:
+    driver: bridge
